@@ -75,3 +75,4 @@ H.264 and HEVC encoding use GPU acceleration when a supported GPU is detected. P
 Magix Vegas Post is a trademark of Magix Software GmbH. Windows is a trademark of Microsoft Corporation. Feature availability, rendering behavior, and plug-in support may vary by build and hardware configuration.
 
 <!-- m:08ae45bc62 -->
+
